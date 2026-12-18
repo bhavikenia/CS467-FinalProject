@@ -1,0 +1,10 @@
+feature,epsilon_sq,country vs hip-hop/rap,country vs pop,hip-hop/rap vs pop
+mattr,0.08,-0.10 (negligible),+0.26 (small),+0.34 (medium)
+rep_line_ratio,0.079,+0.34 (medium),-0.02 (negligible),-0.33 (small)
+rhyme_density,0.012,+0.20 (small),+0.17 (small),-0.00 (negligible)
+avg_line_words,0.108,-0.20 (small),+0.25 (small),+0.40 (medium)
+avg_word_len,0.0,+0.01 (negligible),+0.02 (negligible),+0.01 (negligible)
+first_person_rate,0.004,-0.11 (negligible),-0.05 (negligible),+0.05 (negligible)
+second_person_rate,0.038,+0.07 (negligible),-0.14 (negligible),-0.24 (small)
+sentiment,0.075,+0.38 (medium),+0.09 (negligible),-0.30 (small)
+n_words,0.274,-0.62 (large),+0.09 (negligible),+0.62 (large)

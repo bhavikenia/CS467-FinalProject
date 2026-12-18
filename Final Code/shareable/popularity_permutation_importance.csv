@@ -1,0 +1,14 @@
+,permutation importance
+year,0.2157
+n_words,0.072
+avg_line_words,0.0369
+g_hip-hop/rap,0.0188
+mattr,0.0101
+rhyme_density,0.0091
+rep_line_ratio,0.0065
+g_country,0.0053
+sentiment,0.0026
+first_person_rate,0.0024
+g_pop,0.0021
+avg_word_len,0.0017
+second_person_rate,0.0003

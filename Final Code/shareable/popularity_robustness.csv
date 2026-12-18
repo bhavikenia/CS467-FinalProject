@@ -1,0 +1,4 @@
+setting,n_songs,R2_baseline,R2_with_features,delta_R2,ci_low,ci_high
+"all songs, target = log views (reference)",122350,0.108,0.18,0.071,0.067,0.075
+"drop pop-2015, target = log views",113011,0.113,0.185,0.072,0.067,0.076
+"all songs, target = percentile in genre-year",122350,-0.001,0.071,0.072,0.068,0.076

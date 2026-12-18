@@ -1,0 +1,5 @@
+comparison,delta_R2,ci_low,ci_high,excludes_0
+2. + n_words only  vs  1. genre + year,0.04,0.037,0.043,True
+3. + all lyric features  vs  1. genre + year,0.071,0.067,0.075,True
+3. + all lyric features  vs  2. + n_words only,0.031,0.029,0.034,True
+"4. + features, no n_words  vs  1. genre + year",0.057,0.054,0.06,True

@@ -1,0 +1,3 @@
+model,R2,MAE,Spearman,dR2 vs first row,ci_low,ci_high
+genre + year + lyric features,0.18,1.513,0.422,,,
+  + template metaphor/wordplay rates,0.179,1.513,0.422,-0.0,-0.0,0.0

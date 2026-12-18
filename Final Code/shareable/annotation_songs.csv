@@ -1,0 +1,121 @@
+song_id,genre,theme,title,artist,year,views,n_words,double_annotate
+7544089,hip-hop/rap,love/relationships,Drowning in My Thoughts,KTOE,2021,15,188,False
+7095553,hip-hop/rap,love/relationships,Smooth Love,Gksttar,2021,43,570,False
+4102869,country,love/relationships,Rexanimarum,Israel Nash,2013,430,235,False
+3094381,hip-hop/rap,love/relationships,Pw,Losart,2017,16,332,True
+3579928,country,struggle/identity,I Drink,Bobby Bare,2017,894,169,False
+3869344,hip-hop/rap,struggle/identity,The Beast,Qorygore,2018,15339,399,False
+277130,hip-hop/rap,struggle/identity,Jerusalem intro,Mickey DAZE,2013,22,191,False
+591732,country,love/relationships,Let Me Remind You Again,Billy Gilman,2006,78,145,False
+7566111,hip-hop/rap,love/relationships,Luv Me Now?,Perry Maysun,2022,17,538,True
+1457491,pop,struggle/identity,Xanthology,Only Crime,2015,30,85,False
+6839714,country,love/relationships,Aint God Good,Brian Free & Assurance,1997,458,200,False
+5159417,hip-hop/rap,struggle/identity,Toxic Waste,ST4T1C,2020,82,164,False
+6697391,country,love/relationships,You Keep Getting Me Drunk,Justin Moore,2021,218,262,False
+3690996,country,struggle/identity,Im Just AS Wrong,Balsam Range,2007,30,193,False
+2814862,pop,love/relationships,Infatuated,Androopers,2016,7,163,False
+1218194,pop,love/relationships,Cause Its Love Saint Parallelogram,Robyn Hitchcock & The Venus 3,2006,152,185,False
+3039988,pop,struggle/identity,Lost Me,Mary Komasa,2015,1975,201,False
+1571581,country,love/relationships,Evil Woman,Josh Abbott Band,2008,69,134,True
+1136824,pop,love/relationships,Little Bit Of Poison,Denice Franke,2015,33,205,False
+2436114,pop,struggle/identity,If I lose myself tonight Louis Quinn Bootleg remix,OneRepublic,2016,614,183,False
+4422885,hip-hop/rap,struggle/identity,Leave Me Alone,Lil Xtra,2019,820,246,False
+2845184,hip-hop/rap,love/relationships,Outro,Vince Exito,2016,22,317,False
+3279626,country,struggle/identity,I Get High,Taylor Ray Holbrook,2016,923,255,False
+7632906,hip-hop/rap,struggle/identity,Intro,Gav,2022,7,88,False
+5389384,hip-hop/rap,love/relationships,Black Rose,Byron Bank,2020,39,600,False
+191654,country,love/relationships,Write This Down,George Strait,1999,13992,198,False
+5276471,country,love/relationships,4 Train,Mipso,2015,130,165,True
+1314817,pop,struggle/identity,7 Years And 50 Days Album Version,Groove Coverage,2015,44,347,False
+7482111,hip-hop/rap,struggle/identity,Demons,Onalenna,2021,12,498,False
+205182,pop,love/relationships,Forbidden Fruit,Jessica Simpson,2003,545,356,True
+2838405,country,struggle/identity,I’ll Be Fine,Sierra Hull,2016,464,201,False
+5355066,hip-hop/rap,struggle/identity,Drown My Sorrows,Naits,2020,2436,247,False
+7649608,country,struggle/identity,Only Time,Somebody's Darling,1993,8,212,False
+1726788,pop,love/relationships,Lust,Never Shout Never,2012,351,182,False
+3909585,hip-hop/rap,love/relationships,Want Some More,Stan Lane,2018,541,484,False
+1147803,pop,struggle/identity,The Wizard,Finley Quaye,2015,24,96,False
+194863,country,struggle/identity,Firebird Fly,Little Big Town,2007,141,194,False
+7348519,hip-hop/rap,love/relationships,Go,Destroy Lonely,2021,278,328,False
+6532388,pop,struggle/identity,Demons,Djouher,2021,58,231,False
+2501155,country,love/relationships,Winters Night,Doc Watson,1996,91,154,False
+5677127,country,struggle/identity,Fix You,Jesse Daniel Smith,2016,17,187,False
+5587321,country,struggle/identity,Authority Song,Todd Tilghman & Blake Shelton,2020,276,246,False
+2282995,hip-hop/rap,struggle/identity,Servin,Problem,2015,905,457,False
+7258259,country,struggle/identity,Forever,Graycie York,2020,57,197,False
+6534087,pop,love/relationships,New Illusion,Houndstooth (Band),2013,123,115,False
+2933843,pop,love/relationships,Make Love,Highly Sedated,2016,890,303,False
+196178,country,love/relationships,American Honey,Lady A,2010,10997,216,False
+4265024,pop,love/relationships,Sweetest memories,Akcent,2018,7,263,False
+4670000,hip-hop/rap,struggle/identity,CHAOS,Marc Vinyls,2018,16,453,False
+7659924,country,struggle/identity,The Sun is Burning,Luke Kelly,2022,33,170,False
+3545136,hip-hop/rap,love/relationships,Phone Calls Interlude,Kresnt,2019,1511,353,False
+4637756,country,struggle/identity,Ill Cry,Juanita Stein,2017,142,206,True
+7319366,country,love/relationships,Dream Softly,Volume Five,2015,12,194,False
+181233,hip-hop/rap,struggle/identity,My Grind,DeStorm,2012,477,421,False
+2411329,country,struggle/identity,My Blood Part 2,The Mother Truckers,2004,26,275,False
+1376414,pop,struggle/identity,Put The Blame On History,Ywis,1995,16,288,False
+190506,country,love/relationships,Renegade,Tim McGraw,1995,186,204,False
+2882483,hip-hop/rap,love/relationships,So You Wanna Bang,Conejo,2006,167,420,False
+3884136,hip-hop/rap,struggle/identity,No Option,Deezy216,2018,42,746,False
+5968654,hip-hop/rap,struggle/identity,2times,Nerd1k,2020,282,441,False
+1045786,pop,love/relationships,Little Death,W.A.S.P.,1997,245,271,False
+7723936,country,struggle/identity,The Story of Snny,underscores,2022,112,989,False
+3914916,country,love/relationships,Another Bridge to Burn,Loretta Lynn,2018,492,205,False
+1689847,pop,love/relationships,Taste Of Honey,Lizz Wright,2005,744,102,True
+4156534,pop,struggle/identity,Greater than the Mountains,Hope City Music,2016,6,142,True
+7305330,country,love/relationships,With You,Ennis Sisters,2009,4,217,False
+3708418,country,love/relationships,Banjo Pickin Girl,Abigail Washburn And The Sparrow Quartet,2008,381,166,False
+3328163,pop,love/relationships,House Of The Rising Sun,Francesca Belmonte,2015,58,137,False
+3695312,country,love/relationships,For You My Love Remix,BUNT.,2018,123,175,False
+1947225,country,love/relationships,All My Exs Live In Texas,Sanger D. Shafer,2004,4609,199,True
+4800349,country,struggle/identity,Teen Bride,Leslie Stevens,2019,62,97,False
+1249609,pop,struggle/identity,No Wings to Burn,Tad Morose,2000,31,168,True
+154244,country,love/relationships,Crash My Party,Luke Bryan,2013,18466,356,False
+4213655,hip-hop/rap,struggle/identity,Fury,Insane Clown Posse,2019,5424,717,True
+4492636,pop,struggle/identity,Cello Song John Peel Sessions,Nick Drake,2014,18,120,False
+5445500,pop,love/relationships,Shuffle,Jennie Lena,2020,19,228,False
+4890308,hip-hop/rap,love/relationships,We Met In France,eleven7four,2019,576,443,False
+4377996,hip-hop/rap,love/relationships,Forbidden,Petravita,2019,26,301,False
+1186059,pop,love/relationships,It Hurts,Bad Bad Hats,2013,4131,109,True
+2475036,hip-hop/rap,love/relationships,SheDGAF Remix,Broderick Batts,2016,4266,521,False
+7409571,pop,love/relationships,Carbon Dream,Eagle Eyed Tiger,2018,9,118,True
+595633,hip-hop/rap,struggle/identity,LoSt,DeZeL-I,2014,77,521,True
+1282804,pop,struggle/identity,Street Joy,White Denim,2011,2855,138,False
+159027,hip-hop/rap,struggle/identity,Inside My ZoneThe Zone Remix,Keo (US),2013,76,332,False
+1304091,pop,love/relationships,Sweeter,Kim Burrell,2011,731,238,False
+6611014,hip-hop/rap,love/relationships,RapFreestyle,By Clex Duos,2021,6,222,True
+3737238,hip-hop/rap,love/relationships,Rich boy,Lil Turk,2018,106,332,False
+3550811,hip-hop/rap,love/relationships,​moonlight,Juice WRLD,2017,471712,490,False
+6569943,pop,struggle/identity,Not Alone,Freddie Starr,1993,4,164,True
+3348275,hip-hop/rap,love/relationships,Not Enough,Off.white,2017,287,531,True
+5479900,hip-hop/rap,struggle/identity,Am Yours,Jozeph Asa,2020,27,527,True
+720366,country,struggle/identity,The Things I Regret,Brandi Carlile,2015,4683,360,False
+4337114,pop,struggle/identity,Black,William Carr,2019,8,178,False
+6029481,hip-hop/rap,love/relationships,Romeo and Juliet,DaBoii,2020,660,353,False
+5055992,hip-hop/rap,struggle/identity,Cosmic Breather,Viceroy Tryp,2019,14,444,False
+1213539,pop,struggle/identity,Rain,Audiovent,2002,131,189,False
+7767532,country,struggle/identity,Tea Kettle,Alysari,2022,9,165,True
+6000698,country,struggle/identity,Texas Dream,Titanic Sinclair,2020,610,215,False
+4931286,pop,struggle/identity,Maybe In The Summer,SASSY 009,2019,1589,218,True
+3815930,country,love/relationships,Back Before You Sucked,Cooder Graw,2018,128,190,True
+31269,hip-hop/rap,love/relationships,Mrs. International,Method Man & Redman,2009,12260,572,False
+879313,country,struggle/identity,A World of Hurt,Drive-By Truckers,2006,1612,369,True
+5154994,country,love/relationships,What She Does,Dylan Jakobsen,2019,3,281,False
+4758009,country,struggle/identity,Tired,Kolby Cooper,2019,5985,275,False
+1336845,pop,struggle/identity,Cyclone McClusky,Gaelic Storm,2010,141,233,False
+1225467,pop,love/relationships,Crazy,Chris Duarte,2015,41,241,False
+3296159,pop,love/relationships,I Dont Wanna,Camila Recchio,2017,206,280,False
+3907864,pop,struggle/identity,Labyrinth,The Grinning Man,2018,2080,601,False
+15616,hip-hop/rap,struggle/identity,Nobody Move Nobody Get Hurt,Daddy-O,1993,304,457,False
+1253141,pop,love/relationships,My Baby Just Cares for Me,"Nat ""King"" Cole",2015,215,167,False
+1407833,pop,love/relationships,Lets Work Together,George Thorogood & The Destroyers,2015,180,344,False
+1369049,pop,struggle/identity,Quietly Kissing Death,The Old Dead Tree,2015,84,124,False
+144193,country,struggle/identity,Undo It,Carrie Underwood,2009,7278,363,True
+7776736,hip-hop/rap,struggle/identity,My Brother,Jesse Jagz,2010,3,523,True
+4002409,hip-hop/rap,struggle/identity,Sensations of a Darker Day,Poppy Tears,2018,26,86,False
+1602220,pop,struggle/identity,Get A Better One,Chris Smither,1999,208,259,False
+3192240,country,love/relationships,When You Like Me,Chris Janson,2017,1308,244,False
+6170920,pop,love/relationships,Love Again,AVAION,2020,3892,125,False
+5494289,hip-hop/rap,love/relationships,He Jealous,Yung Bleu,2020,9909,385,False
+3771049,pop,struggle/identity,I Am With You,Benjamin Francis Leftwich,2018,1251,167,False

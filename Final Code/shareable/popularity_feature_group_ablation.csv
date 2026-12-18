@@ -1,0 +1,7 @@
+feature group removed,R2_without,R2_lost
+"structure (rep_line_ratio, avg_line_words)",0.1623,0.0172
+length (n_words),0.1652,0.0144
+rhyme (rhyme_density),0.1756,0.004
+"lexical (mattr, avg_word_len)",0.1764,0.0032
+sentiment (VADER),0.1787,0.0009
+person (first/second person rate),0.1797,-0.0002

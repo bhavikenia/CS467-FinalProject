@@ -1,0 +1,5 @@
+model,R2,R2 fold sd,MAE,Spearman
+1. genre + year,0.108,0.006,1.582,0.336
+2. + n_words only,0.148,0.007,1.545,0.389
+3. + all lyric features,0.18,0.006,1.513,0.422
+"4. + features, no n_words",0.165,0.005,1.526,0.407

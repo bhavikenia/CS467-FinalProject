@@ -1,0 +1,15 @@
+UNIT: one lyric line. Label every line 0/1 for METAPHOR and 0/1 for WORDPLAY. The two labels are independent (a line can be both).
+
+METAPHOR (MIPVU-style; Steen et al., 2010)
+Label 1 if at least one content word (noun, verb, adjective, adverb) in the line is used metaphorically:
+  1. Decide what the word means IN THIS CONTEXT.
+  2. Ask whether it has a more basic meaning (more concrete, more bodily, or historically older) that differs from the contextual meaning.
+  3. If yes, and the contextual meaning can be understood by comparison with the basic one, label 1.
+COUNTS: novel metaphors ("my heart is a battlefield"), conventional ones ("drowning in debt", "cold heart"), personification, similes and direct comparisons ("like a ghost").
+DOES NOT COUNT: literal uses, proper names, prepositions and other function words, ad-libs and vocables ("yeah", "ooh"), fixed phrases whose words are no longer felt as figurative ("by the way"), readings that need guessing.
+
+WORDPLAY (cf. SemEval-2017 Task 7 pun categories)
+Label 1 if the line deliberately plays on form or meaning: a pun or double meaning (one word or phrase works in two senses), homophone or homograph play, a twisted idiom or cliche, or a word reused in a different sense.
+DOES NOT COUNT: rhyme, alliteration, repetition, slang, or metaphor by itself.
+
+When unsure, label 0 and note the song_id and line_no to discuss with your partner.
