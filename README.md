@@ -13,7 +13,7 @@ This project looks at whether wordplay and metaphor in song lyrics differ across
 - There are two notebooks since the data was big as well as both notebooks in Final Submission folder we used for our final presentation
 
 **Final Presentation Slide Deck**
-- [Slide Deck used for Class](https://www.kaggle.com/datasets/nikhilnayak123/5-million-song-lyrics-dataset/code) 
+- [Slide Deck used for Class](https://github.com/bhavikenia/CS467-FinalProject/blob/main/NLP%20Final%20Project.pdf) 
 
 ## Description
 We ask two questions on one dataset of song lyrics:
